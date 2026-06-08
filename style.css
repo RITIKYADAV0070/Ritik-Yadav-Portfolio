@@ -135,14 +135,9 @@ nav {
 
 /* ─── Skills ─── */
 #skills { background: var(--bg); transition: background 0.4s; }
-.skills-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 28px; }
-.skill-category { background: var(--skill-bg); border: 1px solid var(--border-card); border-radius: 18px; padding: 32px; transition: all 0.4s; box-shadow: var(--shadow); }
-.skill-category:hover { border-color: rgba(99,102,241,0.2); box-shadow: 0 12px 32px rgba(99,102,241,0.07); transform: translateY(-3px); }
-.skill-category h3 { font-size: 1rem; font-weight: 700; color: var(--text); margin-bottom: 12px; letter-spacing: -0.3px; }
-.skill-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-.skill-tags:last-child { margin-bottom: 0; }
-.skill-tags span { background: linear-gradient(135deg,rgba(99,102,241,0.08),rgba(99,102,241,0.03)); border: 1px solid rgba(99,102,241,0.15); color: var(--syntax); padding: 5px 14px; border-radius: 18px; font-size: 0.82rem; font-weight: 500; transition: all 0.3s; cursor: default; }
-.skill-tags span:hover { background: linear-gradient(135deg,rgba(99,102,241,0.18),rgba(99,102,241,0.1)); transform: translateY(-3px) scale(1.02); box-shadow: 0 8px 20px rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.3); }
+#skills .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; max-width: 700px; }
+#skills .skill-tags span { background: linear-gradient(135deg,rgba(99,102,241,0.08),rgba(99,102,241,0.03)); border: 1px solid rgba(99,102,241,0.15); color: var(--syntax); padding: 8px 20px; border-radius: 18px; font-size: 0.9rem; font-weight: 500; transition: all 0.3s; cursor: default; }
+#skills .skill-tags span:hover { background: linear-gradient(135deg,rgba(99,102,241,0.18),rgba(99,102,241,0.1)); transform: translateY(-3px) scale(1.02); box-shadow: 0 8px 20px rgba(99,102,241,0.15); border-color: rgba(99,102,241,0.3); }
 
 /* ─── Timeline ─── */
 #experience { background: var(--bg-alt); transition: background 0.4s; position: relative; }
@@ -158,6 +153,7 @@ nav {
 .timeline-content ul { list-style: none; counter-reset: exp-counter; }
 .timeline-content ul li { counter-increment: exp-counter; position: relative; padding-left: 32px; color: var(--text-body); font-size: 0.95rem; margin-bottom: 12px; line-height: 1.75; }
 .timeline-content ul li::before { content: counter(exp-counter); position: absolute; left: 0; top: 3px; width: 22px; height: 22px; border-radius: 50%; background: rgba(99,102,241,0.12); color: #6366f1; font-size: 0.72rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.num-highlight { color: #6366f1; font-weight: 700; }
 
 /* ─── Projects ─── */
 #projects { background: var(--bg); transition: background 0.4s; }
