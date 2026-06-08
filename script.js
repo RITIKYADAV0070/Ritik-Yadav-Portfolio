@@ -23,6 +23,24 @@ document.querySelector('#hero').addEventListener('mousemove', e => {
   });
 });
 
+// ─── Hamburger ───
+const hamburger = document.createElement('button');
+hamburger.className = 'hamburger';
+hamburger.innerHTML = '<span></span><span></span><span></span>';
+document.querySelector('.nav-content').appendChild(hamburger);
+
+hamburger.addEventListener('click', () => {
+  document.querySelector('.nav-links').classList.toggle('open');
+  hamburger.classList.toggle('active');
+});
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelector('.nav-links').classList.remove('open');
+    hamburger.classList.remove('active');
+  });
+});
+
 // ─── Smooth Scroll ───
 document.querySelectorAll('nav a[href^="#"]').forEach(link => {
   link.addEventListener('click', e => {
@@ -100,6 +118,20 @@ const revealObserver = new IntersectionObserver(entries => {
 
 document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => revealObserver.observe(el));
 
+// ─── Back to Top ───
+const backToTop = document.createElement('button');
+backToTop.className = 'back-to-top';
+backToTop.innerHTML = '&#8593;';
+document.body.appendChild(backToTop);
+
+window.addEventListener('scroll', () => {
+  backToTop.classList.toggle('visible', window.scrollY > 400);
+});
+
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
 // ─── 3D Tilt on Cards ───
 document.querySelectorAll('[data-tilt]').forEach(card => {
   card.addEventListener('mousemove', e => {
@@ -123,7 +155,7 @@ document.querySelectorAll('[data-tilt]').forEach(card => {
 document.getElementById('resume-download').addEventListener('click', e => {
   e.preventDefault();
   const resumeData = `Ritik Yadav
-Gurgaon, India — +91-9773738240 — ritikrao673@gmail.com
+Bangalore, India — +91-9773738240 — ritikrao673@gmail.com
 LinkedIn — GitHub
 
 Professional Summary
